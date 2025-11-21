@@ -1,0 +1,18 @@
+Name:Sarthak Mood:Sad Recommended:Classical / Instrumental
+Name:Sarthak Mood:Happy Recommended:Pop / Upbeat
+Name:Sarthak Mood:Happy Recommended:Pop / Upbeat
+Name:Sarthak Mood:Happy Recommended:Pop / Upbeat
+Name:Sarthak Mood:Calm Recommended:Ambient / Calm
+Name:Shreya Mood:Happy Recommended:Pop / Upbeat
+Name:Krishna Mood:Calm Recommended:Ambient / Calm
+Name:chinmay Mood:Calm Recommended:Ambient / Calm
+Name:chinmay Mood:Happy Recommended:Pop / Upbeat
+Name:rashi Mood:Calm Recommended:Ambient / Calm
+Name:rashi Mood:Calm Recommended:Ambient / Calm
+Name:vedant Mood:Energetic Recommended:EDM / Energetic
+Name:vedant Mood:Energetic Recommended:EDM / Energetic
+Name:sarthak  Mood:Calm Recommended:Ambient / Calm
+Name:shrawani  Mood:Calm Recommended:Ambient / Calm
+Name:Sarthak  Mood:Sad Recommended:Classical / Instrumental
+Name:Sarthak Mood:Focused Recommended:Lo-fi / Study Beats
+Name:Sarthak Mood:Sad Recommended:Classical / Instrumental
